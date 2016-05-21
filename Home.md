@@ -27,7 +27,7 @@
 ```
 
 ### GraphicContext
+* GraphicContext is a place which user's contents will be painted.
 * GraphicContext provides ways to access specific graphic contexts such as svg, document, connection, grid, feedback, guide, handle, mask, viewport and any user defined graphic context.
 * GraphicContext can be configured by user defined GraphicContextFactory. Without user defined GraphicContextFactory, GraphicContainer makes default contexts(layers) using DefaultGraphicContextFactory.
 ![image](https://cloud.githubusercontent.com/assets/7447396/15447759/6f74ff06-1f87-11e6-9cf9-dfc82b43b1fc.png)
-
