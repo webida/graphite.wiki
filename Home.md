@@ -39,8 +39,8 @@
 * GraphicContext is a place which user's contents will be painted.
 ```
     interface GraphicContext {
-        caller getter Layer getLayer(in String id);
-        caller getter Widget getContextRoot();
+        Layer getLayer(in String id);
+        Widget getContextRoot();
     };
 ```
 * GraphicContext provides ways to access specific graphic contexts such as svg, document, connection, grid, feedback, guide, handle, mask, viewport and any user defined graphic context.
