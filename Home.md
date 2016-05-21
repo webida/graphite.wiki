@@ -36,3 +36,8 @@
 ### GraphicContextFactory
 * GraphicContextFactory should inherits GraphicContextFactory abstract constructor.
 * GraphicContextFactory should implement two methods, getContextRoot(), getGraphicContext().
+* User can use their own GraphicContextFactory like this.
+```js
+    var shell = new GraphiteShell('container', SomeGraphicContextFactory);
+    //SomeGraphicContextFactory should inherits GraphicContextFactory.
+```
