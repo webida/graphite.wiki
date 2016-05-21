@@ -12,7 +12,8 @@
 ```
 * GraphicContainer creates GraphicContext.
 ```js
-    graphicContainer.createGraphicContext();
+    //GraphicContainer.getGraphicContext API
+    GraphicContainer.getGraphicContext();
 ```
 * GraphicContainer provides a way to setup user's content root.
 ```js
