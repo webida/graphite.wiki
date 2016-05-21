@@ -35,9 +35,10 @@
 
 ### GraphicContextFactory
 * GraphicContextFactory constructs a structure for GraphicContext.
+* Basically and internally, DefaultGraphicContextFactory will be used.
+* If you need custom layer structure for GraphicContext, you can make your own GraphicContextFactory.
 * GraphicContextFactory should inherits GraphicContextFactory abstract constructor.
 * GraphicContextFactory should implement two methods, getContextRoot(), getGraphicContext().
-* If you need custom layer structure for GraphicContext, you can make your own GraphicContextFactory.
 ```js
     var shell = new GraphiteShell('container', SomeGraphicContextFactory);
     //SomeGraphicContextFactory should inherit GraphicContextFactory.
