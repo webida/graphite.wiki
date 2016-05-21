@@ -4,7 +4,7 @@
 
 ### GraphicContainer
 * GraphicContainer wraps and manages a given HTMLElement which will contain graphical contents.
-```
+```js
     interface GraphicContainer {
         void setElement(HTMLElement element);
         HTMLElement getElement();
@@ -37,7 +37,7 @@
 
 ### GraphicContext
 * GraphicContext is a place which user's contents will be painted.
-```
+```js
     interface GraphicContext {
         Layer getLayer(in String id);
         Widget getContextRoot();
@@ -54,7 +54,7 @@
 
 ### GraphicContextFactory
 * GraphicContextFactory constructs a structure for GraphicContext.
-```
+```js
     interface GraphicContextFactory {
         GraphicContext createGraphicContext();
     };
