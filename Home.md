@@ -8,6 +8,8 @@
     interface GraphicContainer {
         void setElement(HTMLElement element);
         HTMLElement getElement();
+        void setEventReceiver(HTMLElement element);
+        HTMLElement getEventReceiver();
         void setContents(Widget contents);
         Widget getContents();
         void setGraphicContextFactory(GraphicContextFactory Factory);
@@ -33,6 +35,11 @@
 ```js
     //Pseudo code.
     var graphicContext = container.getGraphicContext();
+```
+* GraphicContainer has an EventReceiver Element, which receives all the events occurred on GraphicContainer.
+```js
+    //Pseudo code.
+    var mask = container.getEventReceiver();
 ```
 
 ### GraphicContext
