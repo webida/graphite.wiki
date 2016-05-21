@@ -24,7 +24,7 @@
     var element = document.getElementById('container');
     var container = new GraphicContainer(element, GraphicContextFactory);
 ```
-* GraphicContainer provides a way to setup user's content root.
+* GraphicContainer provides a way to add user's content root.
 ```js
     //Pseudo code.
     var userContentRoot = new SomeWidget();
