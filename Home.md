@@ -6,10 +6,9 @@
 * GraphicContainer wraps and manages a given HTMLElement which will contain graphical contents.
 ```js
     interface GraphicContainer {
+        attribute HTMLElement mask;
         void setElement(HTMLElement element);
         HTMLElement getElement();
-        void setEventReceiver(HTMLElement element);
-        HTMLElement getEventReceiver();
         void setContents(Widget contents);
         Widget getContents();
         void setGraphicContextFactory(GraphicContextFactory Factory);
@@ -36,10 +35,13 @@
     //Pseudo code.
     var graphicContext = container.getGraphicContext();
 ```
-* GraphicContainer has an EventReceiver Element, which receives all the events occurred on GraphicContainer.
+* GraphicContainer has an attribute mask, which receives all the events occurred on GraphicContainer.
 ```js
     //Pseudo code.
-    var mask = container.getEventReceiver();
+    var mask = container.mask;
+    mask.addEventListener();
+    //This is just an example, you don't need to do this,
+    //graphite automatically listens events from mask.
 ```
 
 ### GraphicContext
