@@ -16,6 +16,15 @@
         GraphicContext getGraphicContext();
     };
 ```
+```
+   GraphicContainer knows
+
+   1. What element receives user event
+   2. What element contains(wraps) graphical contents
+   3. How to append user's content
+   4. How to construct graphical context(layers)
+   5. How to get graphical context
+```
 ```html
     <div id='container'></div>
 ```
@@ -48,8 +57,10 @@
 * GraphicContext is a place which user's contents will be painted.
 ```js
     interface GraphicContext {
-        Layer getLayer(in String id);
+        Layer getLayer(String id);
         Widget getContextRoot();
+        void setContents(Widget contents);
+        void setContentsMapRule(Object rule);
     };
 ```
 * GraphicContext provides ways to access specific graphic contexts such as svg, document, connection, grid, feedback, guide, handle, mask, viewport and any user defined graphic context.
