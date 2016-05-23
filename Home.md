@@ -59,6 +59,7 @@
     interface GraphicContext {
         void setLayer(String id, Layer layer);
         Layer getLayer(String id);
+        void setContextRoot(Widget contextRoot);
         Widget getContextRoot();
         void setContents(Widget contents);
         void setContentsMapRule(Object rule);
