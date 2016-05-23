@@ -57,6 +57,7 @@
 * GraphicContext is a place which user's contents will be painted.
 ```js
     interface GraphicContext {
+        void setLayer(String id, Layer layer);
         Layer getLayer(String id);
         Widget getContextRoot();
         void setContents(Widget contents);
