@@ -53,6 +53,7 @@
         Widget getContextRoot();
         void setContents(Widget contents);
         void setContentsMapRule(Map rule);
+        void setEventReceiver(HTMLElement receiver);
         HTMLElement getEventReceiver();
     };
 ```
