@@ -51,10 +51,10 @@
         Layer getLayer(String id);
         void setContextRoot(Widget contextRoot);
         Widget getContextRoot();
-        void setContents(Widget contents);
-        void setContentsMapRule(Map rule);
         void setEventReceiver(HTMLElement receiver);
         HTMLElement getEventReceiver();
+        void setContents(Widget contents);
+        void setContentsMapRule(Map rule);
     };
 ```
 * GraphicContext provides ways to access specific graphic contexts such as svg, document, connection, grid, feedback, guide, handle, mask, viewport and any user defined graphic context.
