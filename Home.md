@@ -12,7 +12,7 @@
         Widget getContents();
         void setGraphicContextFactory(GraphicContextFactory Factory);
         GraphicContextFactory getGraphicContextFactory();
-        GraphicContext getGraphicContext();
+        GraphicContext graphicContext();
     };
 ```
 ```
