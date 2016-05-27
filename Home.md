@@ -49,8 +49,8 @@
     interface GraphicContext {
         void setLayer(String id, Layer layer);
         Layer getLayer(String id);
-        void setContextRoot(Widget contextRoot);
-        Widget getContextRoot();
+        void root(Widget contextRoot);
+        Widget root();
         void setEventReceiver(HTMLElement receiver);
         HTMLElement getEventReceiver();
         void setContents(Widget contents);
